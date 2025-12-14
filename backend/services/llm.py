@@ -1,9 +1,7 @@
 import os
 import google.generativeai as genai
 from models import AnalysisResult
-import typing
 import json
-import re
 
 # Configure Gemini
 api_key = os.getenv("GEMINI_API_KEY")

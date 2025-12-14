@@ -6,7 +6,7 @@ from database import supabase
 from models import UserSignup, UserLogin, AnalyzeRequest, AnalysisResult
 from services.github import fetch_repo_data
 from services.llm import analyze_codebase
-import uuid
+
 
 app = FastAPI(title="GitMentor AI Backend")
 
